@@ -33,7 +33,7 @@ javac --release 17 -encoding UTF-8 -d out -cp lib/sqlite-jdbc-3.47.1.0.jar src/*
 
 ### 2. Staff Password Configuration
 
-Run the following commands in the same terminal:
+Run the following commands in the same terminal (it may be shown differently in the demo, but essentially you choose what passowrd for each Staff):
 
 ```cmd
 set SOEN342_PASSWORD_S001=admin123
