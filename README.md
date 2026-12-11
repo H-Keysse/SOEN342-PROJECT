@@ -9,6 +9,12 @@ An appointment tracking system that allows clinic staff to manage patients, appo
 - Nadir Taleb - 40276506
 - Hanad-Keysse Mohamed Hassan - 40299566
 
+### 1. Demo
+
+The demo video will provide a walkthrough of the four critical use cases, as well as additional functionalities such as waiting list management, CSV import/export, iCalendar export and database persistence.
+Due to GitHub's file size limitations, the demonstration video was uploaded to YouTube and can be accessed through the following link: https://youtu.be/5jn89TiAbBk
+
+
 ## Requirements
 
 Java 17 or higher is required to run the application, and the SQLite JDBC library is already included in the project.
@@ -23,7 +29,7 @@ The code is separated into multiple files to give each class its own responsibil
 
 ## Compilation and Execution
 
-### 1. Compilation
+### 2. Compilation
 
 Open Windows Command Prompt (CMD) inside the `code_final/code_final` directory and run:
 
@@ -31,7 +37,7 @@ Open Windows Command Prompt (CMD) inside the `code_final/code_final` directory a
 javac --release 17 -encoding UTF-8 -d out -cp lib/sqlite-jdbc-3.47.1.0.jar src/*.java
 ```
 
-### 2. Staff Password Configuration
+### 3. Staff Password Configuration
 
 Run the following commands in the same terminal (it may be shown differently in the demo, but essentially you choose what passowrd for each Staff):
 
@@ -43,13 +49,13 @@ set SOEN342_PASSWORD_S004=doctor456
 set SOEN342_PASSWORD_S005=doctor789
 ```
 
-### 3. Execution
+### 4. Execution
 
 ```cmd
 java -cp "out;lib/sqlite-jdbc-3.47.1.0.jar" Main
 ```
 
-### 4. Staff Accounts
+### 5. Staff Accounts
 
 | Staff ID | Name | Role | Demo Password |
 |---|---|---|---|
@@ -62,11 +68,7 @@ java -cp "out;lib/sqlite-jdbc-3.47.1.0.jar" Main
 S004 and S005 are added to the system after importing the sample CSV.
 
 
-### 5. Demo
-
-The demo video will provide a walkthrough of the four critical use cases, as well as additional functionalities such as waiting list management, CSV import/export, iCalendar export and database persistence.
-
-### 5. Importing Availability
+### 6. Importing Availability
 
 Sign in as administrative staff (S001), select option 4 from the main menu and enter `demo.csv` as the file path.
 
