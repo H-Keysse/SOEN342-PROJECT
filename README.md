@@ -12,7 +12,9 @@ An appointment tracking system that allows clinic staff to manage patients, appo
 ### 1. Demo
 
 The demo video will provide a walkthrough of the four critical use cases, as well as additional functionalities such as waiting list management, CSV import/export, iCalendar export and database persistence.
-Due to GitHub's file size limitations, the demonstration video was uploaded to YouTube and can be accessed through the following link: https://youtu.be/5jn89TiAbBk
+
+> [!IMPORTANT]
+> Due to GitHub's file size limitations, our final demonstration video has been uploaded to YouTube. It can be accessed through the following link: https://youtu.be/5jn89TiAbBk
 
 
 ## Requirements
